@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:43:17-03:00",
+  "generatedAt": "2026-12-28T19:44:04-03:00",
   "portal": "https://academy.stays.net/en/support/home/",
   "firestoreProject": "knowledge-hub-8987c",
   "portalId": "academy",
@@ -10611,20 +10611,6 @@
     },
     {
       "title": "How to change the minimum nights on a listing",
-      "document_id": "stays_doc_1789069915364",
-      "slug": "how-to-change-the-minimum-nights-on-a-listing",
-      "lang": "en-US",
-      "portal": "academy",
-      "category": "pricing",
-      "category_id": "36000006127",
-      "category_name": "Precificação",
-      "subcategory": "Planos Tarifários e Mínimo de Noites",
-      "source": null,
-      "updated": "2026-09-11",
-      "file": "kb/pricing/how-to-change-the-minimum-nights-on-a-listing.md"
-    },
-    {
-      "title": "How to change the minimum nights on a listing",
       "document_id": "stays_doc_1788979609452_en_us",
       "slug": "como-alterar-o-minimo-de-noites-em-um-anuncio",
       "lang": "en-US",
@@ -10636,6 +10622,20 @@
       "source": null,
       "updated": "2026-09-11",
       "file": "kb/pricing/como-alterar-o-minimo-de-noites-em-um-anuncio.md"
+    },
+    {
+      "title": "How to change the minimum nights on a listing",
+      "document_id": "stays_doc_1789069915364",
+      "slug": "how-to-change-the-minimum-nights-on-a-listing",
+      "lang": "en-US",
+      "portal": "academy",
+      "category": "pricing",
+      "category_id": "36000006127",
+      "category_name": "Precificação",
+      "subcategory": "Planos Tarifários e Mínimo de Noites",
+      "source": null,
+      "updated": "2026-09-11",
+      "file": "kb/pricing/how-to-change-the-minimum-nights-on-a-listing.md"
     },
     {
       "title": "How to clone global pricing rules in the pricing per period model?",
