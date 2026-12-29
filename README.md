@@ -2,7 +2,7 @@
 
 > Markdown mirror of the [Stays Academy](https://academy.stays.net/en/support/home/) — auto-updated daily via GitHub Actions.
 
-[![CI](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml) <!-- badge:files -->![963 files](https://img.shields.io/badge/files-963-blue)<!-- /badge --> <!-- badge:date -->![2026-12-29](https://img.shields.io/badge/updated-2026--12--29-green)<!-- /badge -->
+[![CI](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml) <!-- badge:files -->![962 files](https://img.shields.io/badge/files-962-blue)<!-- /badge --> <!-- badge:date -->![2026-12-29](https://img.shields.io/badge/updated-2026--12--29-green)<!-- /badge -->
 
 **Source:** https://academy.stays.net/en/support/home/ · **Language:** English (en-US originals) · **Format:** one `.md` file per article, with YAML frontmatter (title, document id, category, updated date and source URL).
 
@@ -14,7 +14,7 @@
 |---|---|
 | `kb/app-center-partnerships/` | 30 |
 | `kb/calendars/` | 22 |
-| `kb/channel-managers/` | 144 |
+| `kb/channel-managers/` | 143 |
 | `kb/channel-managers/airbnb/` | 4 |
 | `kb/channel-managers/booking-com/` | 2 |
 | `kb/channel-managers/despegar/` | 1 |
@@ -178,7 +178,6 @@
 | `how-to-import-stays-listings-on-casatemporada.md` | How to import Stays listings on CasaTemporada? | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000264122-how-to-import-stays-listings-on-casatemporada-) |
 | `how-to-import-stays-listings-to-temporadalivre.md` | How to import Stays listings to TemporadaLivre | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000368818-how-to-import-stays-listings-to-temporadalivre) |
 | `how-to-improve-airbnb-listings-performance.md` | How to improve Airbnb listings performance | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000512479-how-to-improve-airbnb-listings-performance) |
-| `how-to-link-map-booking-listings-on-stays.md` | How to link (map) Booking listings on Stays | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000094118-how-to-link-map-booking-listings-on-stays) |
 | `how-to-link-my-additional-stays-fees-to-my-booking-listings.md` | How to link my additional Stays fees to my Booking listings? | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000159001-how-to-link-my-additional-stays-fees-to-my-booking-listings-) |
 | `how-to-link-my-stays-fees-to-despegar-fees.md` | How to link my Stays fees to Despegar fees? | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000406094-how-to-link-my-stays-fees-to-despegar-fees-) |
 | `how-to-link-stays-additional-fees-to-expedia.md` | How to link Stays additional fees to Expedia | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000401396-how-to-link-stays-additional-fees-to-expedia) |
