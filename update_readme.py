@@ -7,6 +7,7 @@ category and article tables with title, date and source link.
 
 import os
 import re
+import subprocess
 from datetime import datetime, timezone, timedelta
 
 BRT = timezone(timedelta(hours=-3))
@@ -52,8 +53,25 @@ def collect_articles():
     return articles
 
 
-def build_readme(articles):
-    today = datetime.now(BRT).strftime('%Y-%m-%d')
+def content_changed():
+    """True if the sync touched anything besides README.md."""
+    result = subprocess.run(
+        ['git', 'status', '--porcelain', '--', '.', ':(exclude)README.md'],
+        cwd=BASE_DIR, capture_output=True, text=True)
+    return result.returncode != 0 or bool(result.stdout.strip())
+
+
+def updated_date(readme_path):
+    """Date of the last content change: today only if this sync changed something."""
+    if os.path.exists(readme_path) and not content_changed():
+        with open(readme_path, encoding='utf-8') as f:
+            m = re.search(r'<!-- badge:date -->!\[(\d{4}-\d{2}-\d{2})\]', f.read())
+        if m:
+            return m.group(1)
+    return datetime.now(BRT).strftime('%Y-%m-%d')
+
+
+def build_readme(articles, updated):
     total = len(articles)
     dirs = []
     for a in articles:
@@ -69,7 +87,7 @@ def build_readme(articles):
         f'[![CI](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml/badge.svg)'
         f'](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml) '
         f'<!-- badge:files -->![{total} files](https://img.shields.io/badge/files-{total}-blue)<!-- /badge --> '
-        f'<!-- badge:date -->![{today}](https://img.shields.io/badge/updated-{today.replace("-", "--")}-green)<!-- /badge -->',
+        f'<!-- badge:date -->![{updated}](https://img.shields.io/badge/updated-{updated.replace("-", "--")}-green)<!-- /badge -->',
         '',
         f'**Source:** {PORTAL_URL} · **Language:** English (en-US originals) · '
         '**Format:** one `.md` file per article, with YAML frontmatter (title, '
@@ -109,8 +127,8 @@ def build_readme(articles):
 
 def main():
     articles = collect_articles()
-    text = build_readme(articles)
     readme_path = os.path.join(BASE_DIR, 'README.md')
+    text = build_readme(articles, updated_date(readme_path))
     if os.path.exists(readme_path):
         with open(readme_path, encoding='utf-8') as f:
             if f.read() == text:
