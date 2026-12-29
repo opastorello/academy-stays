@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:07:07-03:00",
+  "generatedAt": "2026-12-29T14:02:39-03:00",
   "portal": "https://academy.stays.net/en/support/home/",
   "firestoreProject": "knowledge-hub-8987c",
   "portalId": "academy",
@@ -363,7 +363,7 @@
       "description": "Check out more details on how to connect with partners such as Airbnb, Booking, Expedia and other OTAs!",
       "parent_id": null,
       "folder": "channel-managers",
-      "articles_count": 144
+      "articles_count": 143
     },
     {
       "id": "36000181125",
@@ -3214,7 +3214,7 @@
       "category_name": "Channel Managers",
       "subcategory": "Booking.com",
       "source": null,
-      "updated": "2026-04-29",
+      "updated": "2026-12-29",
       "file": "kb/channel-managers/como-conectar-um-anuncio-da-booking-na-stays.md"
     },
     {
@@ -3538,20 +3538,6 @@
       "source": "https://academy.stays.net/en/support/solutions/articles/36000512479-how-to-improve-airbnb-listings-performance",
       "updated": "2026-02-23",
       "file": "kb/channel-managers/how-to-improve-airbnb-listings-performance.md"
-    },
-    {
-      "title": "How to link (map) Booking listings on Stays",
-      "document_id": "36000094118_en_us",
-      "slug": "how-to-link-map-booking-listings-on-stays",
-      "lang": "en-US",
-      "portal": "academy",
-      "category": "channel-managers",
-      "category_id": "36000006828",
-      "category_name": "Channel Managers",
-      "subcategory": "Booking.com",
-      "source": "https://academy.stays.net/en/support/solutions/articles/36000094118-how-to-link-map-booking-listings-on-stays",
-      "updated": "2026-02-23",
-      "file": "kb/channel-managers/how-to-link-map-booking-listings-on-stays.md"
     },
     {
       "title": "How to link my additional Stays fees to my Booking listings?",
@@ -4250,7 +4236,7 @@
       "category_name": "Channel Managers",
       "subcategory": "Booking.com",
       "source": "https://academy.stays.net/en/support/solutions/articles/36000207960-what-is-disconnect-and-deactivate-rooms-on-booking-",
-      "updated": "2026-10-30",
+      "updated": "2026-12-29",
       "file": "kb/channel-managers/what-is-disconnect-and-deactivate-rooms-on-booking.md"
     },
     {
@@ -10611,20 +10597,6 @@
     },
     {
       "title": "How to change the minimum nights on a listing",
-      "document_id": "stays_doc_1789069915364",
-      "slug": "how-to-change-the-minimum-nights-on-a-listing",
-      "lang": "en-US",
-      "portal": "academy",
-      "category": "pricing",
-      "category_id": "36000006127",
-      "category_name": "Precificação",
-      "subcategory": "Planos Tarifários e Mínimo de Noites",
-      "source": null,
-      "updated": "2026-09-11",
-      "file": "kb/pricing/how-to-change-the-minimum-nights-on-a-listing.md"
-    },
-    {
-      "title": "How to change the minimum nights on a listing",
       "document_id": "stays_doc_1788979609452_en_us",
       "slug": "como-alterar-o-minimo-de-noites-em-um-anuncio",
       "lang": "en-US",
@@ -10636,6 +10608,20 @@
       "source": null,
       "updated": "2026-09-11",
       "file": "kb/pricing/como-alterar-o-minimo-de-noites-em-um-anuncio.md"
+    },
+    {
+      "title": "How to change the minimum nights on a listing",
+      "document_id": "stays_doc_1789069915364",
+      "slug": "how-to-change-the-minimum-nights-on-a-listing",
+      "lang": "en-US",
+      "portal": "academy",
+      "category": "pricing",
+      "category_id": "36000006127",
+      "category_name": "Precificação",
+      "subcategory": "Planos Tarifários e Mínimo de Noites",
+      "source": null,
+      "updated": "2026-09-11",
+      "file": "kb/pricing/how-to-change-the-minimum-nights-on-a-listing.md"
     },
     {
       "title": "How to clone global pricing rules in the pricing per period model?",

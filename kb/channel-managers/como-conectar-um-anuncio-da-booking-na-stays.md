@@ -10,9 +10,9 @@ category_name: "Channel Managers"
 subcategory: "Booking.com"
 subcategory_id: "36000183054"
 source: ""
-updated: "2026-04-29"
+updated: "2026-12-29"
 created: "2026-04-28"
-content_hash: "3971cc9fec61adb8"
+content_hash: "47893c56f95c4bc738fa33cf41745e07aa606ea6fbb26cdd5c072862dffe8f58"
 ---
 
 # How to connect a Booking listing to Stays

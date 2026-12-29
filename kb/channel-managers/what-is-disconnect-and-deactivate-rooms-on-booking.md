@@ -10,14 +10,12 @@ category_name: "Channel Managers"
 subcategory: "Booking.com"
 subcategory_id: "14bb3cc7d001e748"
 source: "https://academy.stays.net/en/support/solutions/articles/36000207960-what-is-disconnect-and-deactivate-rooms-on-booking-"
-updated: "2026-10-30"
+updated: "2026-12-29"
 created: "2026-01-15"
-content_hash: "bf64374817479f2169308c2de69af1ad2a562bdfe65e55360decd934dc857111"
+content_hash: "2f6623643269295111164b592849b4d14d9490fdb7d639dafce13393c76c1d71"
 ---
 
 # What is "Disconnect" and "Deactivate" rooms on Booking?
-
-![1.00](https://storage.googleapis.com/knowledge-hub-8987c.firebasestorage.app/images/e3d2764cb0093557.webp)
 
 Once your listing is **[connected to Booking.com](/en/support/solutions/articles/36000111558-what-are-the-steps-needed-to-connect-stays-net-and-booking-)** through Stays, each room has the **\[Disconnect room]** and **\[Deactivate room]** options.
 
@@ -45,7 +43,7 @@ To start selling on Booking.com again, click **\[Activate room]**. Before that, 
 
 When you disconnect the room, the change happens only in Stays: the room code is unlinked from the listing, and you can link the listing to another room of your Booking.com property.
 
-Use this option when you **[linked a listing](/en/support/solutions/articles/36000094118-how-to-link-map-booking-listings-on-stays-net-)** to the wrong room during the connection.
+Use this option when you **[linked a listing](https://academy.stays.net/en/support/solutions/articles/stays_doc_1777385196151-como-conectar-um-anuncio-da-booking-na-stays/)** to the wrong room during the connection.
 
 After you confirm, the panel looks like this:
 
