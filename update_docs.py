@@ -24,6 +24,7 @@ import hashlib
 import json
 import os
 import re
+import sys
 import threading
 import time
 import unicodedata
@@ -44,6 +45,7 @@ PORTAL_URL = 'https://academy.stays.net/en/support/home/'
 PAGE_LIMIT = 300        # categories list page size
 QUERY_LIMIT = 2000      # documents runQuery limit (en-US published: ~963)
 DEFAULT_WORKERS = 10
+MIN_FETCH_RATIO = 0.9   # abort if the portal returns fewer articles than this share of kb/
 REQUEST_TIMEOUT = 30
 MAX_RETRIES = 3
 
@@ -436,6 +438,23 @@ def update_documents(documents, by_id, dry_run, workers):
     return totals, catalog_articles
 
 
+def local_files():
+    """Paths of the mirrored articles, relative to the repo root."""
+    return {os.path.relpath(os.path.join(root, name), BASE_DIR)
+            for root, _dirs, files in os.walk(os.path.join(BASE_DIR, 'kb'))
+            for name in files if name.endswith('.md')}
+
+
+def remove_unpublished(articles, dry_run):
+    """Delete articles that left the portal (or moved to another folder)."""
+    stale = sorted(local_files() - {a['file'] for a in articles})
+    for path in stale:
+        safe_print(f"  [REMOVED] {path}")
+        if not dry_run:
+            os.remove(os.path.join(BASE_DIR, path))
+    return len(stale)
+
+
 def write_catalog(categories, articles, dry_run):
     catalog = {
         'generatedAt': datetime.now(BRT).isoformat(timespec='seconds'),
@@ -480,8 +499,15 @@ def main():
     print('Fetching documents...')
     documents = fetch_documents()
     print(f"Documents ({LANG}, published, external): {len(documents)}\n")
+    mirrored = len(local_files())
+    if not categories or len(documents) < mirrored * MIN_FETCH_RATIO:
+        sys.exit(f"Portal returned {len(categories)} categories and {len(documents)} articles, "
+                 f"but {mirrored} are mirrored: "
+                 "incomplete response, nothing was changed")
 
     totals, articles = update_documents(documents, by_id, args.dry_run, args.workers)
+    # a failed article has no entry, so its file would look unpublished
+    removed = 0 if totals['errors'] else remove_unpublished(articles, args.dry_run)
 
     # Catalog: academy categories only, with folder + computed article counts.
     counts = {}
@@ -510,6 +536,7 @@ def main():
     print(f"  New:        {totals['new']}")
     print(f"  Updated:    {totals['updated']}")
     print(f"  Unchanged:  {totals['unchanged']}")
+    print(f"  Removed:    {removed}")
     print(f"  Errors:     {totals['errors']}")
     if args.dry_run:
         print("  (dry-run: no file was modified)")
