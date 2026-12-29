@@ -2,7 +2,7 @@
 
 > Markdown mirror of the [Stays Academy](https://academy.stays.net/en/support/home/) — auto-updated daily via GitHub Actions.
 
-[![CI](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml) <!-- badge:files -->![963 files](https://img.shields.io/badge/files-963-blue)<!-- /badge --> <!-- badge:date -->![2026-12-28](https://img.shields.io/badge/updated-2026--12--28-green)<!-- /badge -->
+[![CI](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml) <!-- badge:files -->![963 files](https://img.shields.io/badge/files-963-blue)<!-- /badge --> <!-- badge:date -->![2026-12-29](https://img.shields.io/badge/updated-2026--12--29-green)<!-- /badge -->
 
 **Source:** https://academy.stays.net/en/support/home/ · **Language:** English (en-US originals) · **Format:** one `.md` file per article, with YAML frontmatter (title, document id, category, updated date and source URL).
 
