@@ -2,7 +2,7 @@
 
 > Markdown mirror of the [Stays Academy](https://academy.stays.net/en/support/home/) — auto-updated daily via GitHub Actions.
 
-[![CI](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml) <!-- badge:files -->![962 files](https://img.shields.io/badge/files-962-blue)<!-- /badge --> <!-- badge:date -->![2026-12-29](https://img.shields.io/badge/updated-2026--12--29-green)<!-- /badge -->
+[![CI](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/academy-stays/actions/workflows/update-docs.yml) <!-- badge:files -->![962 files](https://img.shields.io/badge/files-962-blue)<!-- /badge --> <!-- badge:date -->![2026-12-31](https://img.shields.io/badge/updated-2026--12--31-green)<!-- /badge -->
 
 **Source:** https://academy.stays.net/en/support/home/ · **Language:** English (en-US originals) · **Format:** one `.md` file per article, with YAML frontmatter (title, document id, category, updated date and source URL).
 
@@ -460,7 +460,7 @@
 | `how-to-generate-recurring-transactions-for-administrative-expenses.md` | How to generate recurring transactions for administrative expenses? | 2026-09-14 | [link](https://academy.stays.net/en/support/solutions/articles/36000130613-how-to-generate-recurring-transactions-for-administrative-expenses-) |
 | `how-to-generate-recurring-transactions-for-listings.md` | How to generate recurring transactions for listings? | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000130610-how-to-generate-recurring-transactions-for-listings-) |
 | `how-to-give-partial-access-to-users-in-the-stays-net-cash-flow.md` | How to give partial access to users in the Stays.net cash flow? | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000364857-how-to-give-partial-access-to-users-in-the-stays-net-cash-flow-) |
-| `how-to-issue-nfs-e-with-the-nfs-e-app-in-stays.md` | How to issue NFS-e with the NFS-e app in Stays? | 2026-12-14 |  |
+| `how-to-issue-nfs-e-with-the-nfs-e-app-in-stays.md` | How to issue NFS-e with the NFS-e app in Stays? | 2026-12-30 |  |
 | `how-to-link-reservation-items-to-the-chart-of-accounts.md` | How to link reservation items to the chart of accounts | 2026-04-01 | [link](https://academy.stays.net/en/support/solutions/articles/36000185061-how-to-link-reservation-items-to-the-chart-of-accounts) |
 | `how-to-make-an-internal-transfer-between-my-cash-accounts-and-accounts.md` | How to make an internal transfer between my cash accounts and accounts? | 2026-02-23 | [link](https://academy.stays.net/en/support/solutions/articles/36000249905-how-to-make-an-internal-transfer-between-my-cash-accounts-and-accounts-) |
 | `how-to-manage-open-receipts-of-the-reservations.md` | How to manage open receipts of the reservations? | 2026-02-20 | [link](https://academy.stays.net/en/support/solutions/articles/36000022447-how-to-manage-open-receipts-of-the-reservations-) |

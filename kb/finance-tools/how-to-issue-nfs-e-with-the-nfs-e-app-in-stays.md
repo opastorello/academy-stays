@@ -10,7 +10,7 @@ category_name: ""
 subcategory: "Declarações fiscais"
 subcategory_id: "36000318781"
 source: ""
-updated: "2026-12-14"
+updated: "2026-12-30"
 created: "2026-11-27"
 content_hash: "047e08fb9b651ef3a63c86923e1f404882382257304b26344fb7a3f40b844ed4"
 ---
